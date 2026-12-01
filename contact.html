@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact the Algonquin College Students' Association about ARC activities.">
+    <title>Contact | ARC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="ARC home">
+          <img src="images/logo.svg" alt="ARC" width="80" height="48">
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="contact-hero container" aria-labelledby="contact-title">
+        <div class="contact-intro">
+          <h1 id="contact-title">We Want to Hear From You</h1>
+          <p>If you have an idea for an activity that you think you and your fellow students would love to participate in that we are not already offering, we want to know about it!</p>
+          <img class="contact-art" src="images/contact-img.svg" alt="People sharing contact details by phone and email">
+        </div>
+
+        <form class="contact-form" method="post">
+          <h2>Contact us.</h2>
+          <p class="form-note">This form is a visual prototype and is not connected to a message service yet.</p>
+          <label for="full-name">Full Name</label>
+          <input id="full-name" name="full-name" type="text" autocomplete="name" placeholder="Full Name" required>
+
+          <label for="student-number">Student Number</label>
+          <input id="student-number" name="student-number" type="text" inputmode="numeric" autocomplete="off" placeholder="Student Number" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="Email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Message" rows="5" required></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+
+      <section class="location container" aria-labelledby="location-title">
+        <div class="location-copy">
+          <h2 id="location-title">Our Location.</h2>
+          <h3>Algonquin College Students' Association</h3>
+          <address>
+            <p>Monday to Friday - 8:30am to 6:00pm</p>
+            <p>1385 Woodroffe Avenue (E114)<br>Ottawa, Ontario<br>K2G 1V8</p>
+            <p><a href="tel:+16137274723">(613) 727-4723 x7711</a></p>
+          </address>
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Map showing the Algonquin College Woodroffe campus"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-75.78%2C45.34%2C-75.73%2C45.37&amp;layer=mapnik&amp;marker=45.349%2C-75.754"
+            loading="lazy"
+            referrerpolicy="no-referrer">
+          </iframe>
+          <a href="https://www.openstreetmap.org/?mlat=45.349&amp;mlon=-75.754#map=16/45.349/-75.754">Open map in OpenStreetMap</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="social">
+          <p>Follow us</p>
+          <ul aria-label="Social media">
+            <li><img src="icons/facebook.svg" alt="Facebook"></li>
+            <li><img src="icons/instagram.svg" alt="Instagram"></li>
+            <li><img src="icons/twitter.svg" alt="Twitter"></li>
+            <li><img src="icons/youtube.svg" alt="YouTube"></li>
+          </ul>
+        </div>
+        <a class="back-to-top" href="#top">
+          <img src="icons/arrow.svg" alt="">
+          <span>back to top</span>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
