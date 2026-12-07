@@ -27,6 +27,11 @@
     </header>
 
     <main id="main-content">
+      <!--
+        SECTION: Contact Hero & Intro
+        - Implements a two-column grid layout for desktop scaling down to single column on mobile.
+        - Uses semantic headings and descriptive SVG/image assets with alt text.
+      -->
       <section class="contact-hero container" aria-labelledby="contact-title">
         <div class="contact-intro">
           <h1 id="contact-title">We Want to Hear From You</h1>
@@ -34,6 +39,12 @@
           <img class="contact-art" src="images/contact-img.svg" alt="People sharing contact details by phone and email">
         </div>
 
+        <!--
+          SECTION: Accessible Interactive Form
+          - Every input field (<input>, <textarea>) is paired with an explicit <label for="..."> matching its ID.
+          - Includes HTML5 validation attributes (required, type="email", inputmode="numeric") for UX and error prevention.
+          - Styled with custom focus-visible states to support keyboard navigation access.
+        -->
         <form class="contact-form" method="post">
           <h2>Contact us.</h2>
           <p class="form-note">This form is a visual prototype and is not connected to a message service yet.</p>
@@ -53,6 +64,11 @@
         </form>
       </section>
 
+      <!--
+        SECTION: Location & OpenStreetMap Embed
+        - Uses semantic <address> tag with structured contact info, phone links, and hours.
+        - Embeds an open-source map iframe with a descriptive title attribute for screen readers.
+      -->
       <section class="location container" aria-labelledby="location-title">
         <div class="location-copy">
           <h2 id="location-title">Our Location.</h2>

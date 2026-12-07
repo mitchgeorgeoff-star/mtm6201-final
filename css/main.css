@@ -1,3 +1,8 @@
+/*
+  DESIGN SYSTEM: CSS Custom Properties (:root)
+  - Centralizes brand colors (--white, --green, --black, --muted) to maintain visual consistency across all pages.
+  - Makes global theme updates efficient and clean.
+*/
 :root {
   --white: #f2f2f2;
   --green: #167a5b;
@@ -5,6 +10,12 @@
   --muted: #747474;
 }
 
+/*
+  GLOBAL STYLES & ACCESSIBILITY RESET
+  - Ensures box-sizing is border-box for predictable layout sizing.
+  - Sets smooth scrolling behavior for internal jump links.
+  - Uses the Google Font Raleway with Arial as a fallback and a 1.5 line-height.
+*/
 * {
   box-sizing: border-box;
 }
@@ -27,6 +38,11 @@ svg {
   max-width: 100%;
 }
 
+/*
+  LAYOUT UTILITIES & MATH-BASED FUNCTIONS
+  - .container uses min() and calc() to fluidly bound max content width while leaving responsive side padding.
+  - Uses CSS Grid for macro-layouts (fact grids, service feature rows, partner logos) and Flexbox for micro-alignment.
+*/
 .container {
   width: min(1180px, calc(100% - 48px));
   margin-inline: auto;
@@ -389,6 +405,12 @@ svg {
   height: 38px;
 }
 
+/*
+  RESPONSIVE MEDIA QUERIES
+  - Breakpoints at 1200px, 900px, 700px, and 600px.
+  - Automatically collapses multi-column grids into single-column vertical stacks on mobile devices.
+  - Uses clamp() for selected heading sizes and media queries to adjust spacing, padding, and other font sizes on narrower screens.
+*/
 @media (max-width: 1200px) {
   .container {
     width: min(1080px, calc(100% - 64px));
