@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!--
+      SECTION: Page Metadata & Head Setup
+      - Sets character encoding and responsive viewport settings.
+      - Links Google Fonts (Raleway) and the main stylesheet.
+    -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="ARC student services and activities at Algonquin College.">
@@ -11,8 +16,18 @@
     <link rel="stylesheet" href="css/main.css">
   </head>
   <body id="top">
+    <!--
+      SECTION: Skip Link for Accessibility (a11y)
+      - Hidden off-screen until focused via keyboard tab navigation.
+      - Lets screen reader and keyboard users jump straight to #main-content.
+    -->
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
+    <!--
+      SECTION: Site Header & Main Navigation
+      - Contains the logo brand and primary navigation links (Home, About, Contact).
+      - Uses aria-current="page" to clearly indicate the active page.
+    -->
     <header class="site-header">
       <nav class="nav container" aria-label="Main navigation">
         <a class="brand" href="index.html" aria-label="ARC home">
@@ -27,6 +42,12 @@
     </header>
 
     <main id="main-content">
+      <!--
+        SECTION: Hero Section & Quick Activity Icons
+        - Features the main heading introducing the Algonquin Recreation Centre (ARC).
+        - Displays an accessible list of activities (Bowling, Rock Climbing, Fitness Center, Indoor Court) using inline SVGs.
+        - Includes a call-to-action button and a scroll cue indicator.
+      -->
       <section class="hero" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div class="hero-copy">
@@ -66,6 +87,12 @@
         </div>
       </section>
 
+      <!--
+        SECTION: College Feature & President's Quote (Aside)
+        - Highlights information about Algonquin College using a responsive grid layout.
+        - Includes an <aside> block featuring a quote and photo from the SA President.
+        - Showcases additional campus entertainment options with alternating grid layouts.
+      -->
       <section class="feature" id="discover" aria-labelledby="college-title">
         <div class="container feature-grid">
           <img class="feature-image" src="images/school.jpg" alt="Graduates celebrating together at sunset">
@@ -102,6 +129,10 @@
       </section>
     </main>
 
+    <!--
+      SECTION: Site Footer
+      - Displays social media icons and a 'back to top' jump link for easy navigation.
+    -->
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="social">
