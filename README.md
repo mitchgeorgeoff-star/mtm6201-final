@@ -31,4 +31,4 @@
 - *What it does:* Employs targeted media queries (`@media (max-width: 1200px)`, `900px`, `700px`, `600px`).
 - *Why it's used:* As viewports narrow (especially on mobile screens under 600px), multi-column grids (like the service features and partner logos) automatically collapse into single-column vertical stacks. This prevents text crowding and guarantees that touch targets remain thumb-friendly.
 
-english and communications has always been my strong suit, i notice alot of AI uses american languae, i guess you can notice copy and paste from some, luckily reading and writing english is my stronger skillsets.
+English class and communications has always been my stronger skills, I notice alot of AI uses american spelling, I guess you can notice copy and paste from some, ill write code out on word and copy and paste when I can to save my hands from typing all day and night.
