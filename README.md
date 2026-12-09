@@ -1,7 +1,13 @@
  Project Architecture & Development Notes: ARC Construction Web Portfolio
 
  1. Design System & Global Custom Properties (`:root`)
+Inline SVG icons (aria-hidden="true"): Lets me style easily in CSS, and aria-hidden="true" hides the icon from screen readers since the text label next to it already explains it.
 
+#top + Back-to-Top link: Gives the link a spot to jump back up to the top of the page, with alt="" on the arrow so screen readers don't repeat it.
+
+Skip link + aria-current="page": Skip link lets keyboard users jump straight to the main content; aria-current="page" tells screen readers which page is active.
+
+Alternating feature grids (.reverse): Flips the layout on desktop for variety, and stacks text above images on mobile so people read the heading first.
 - What it does: i used a `:root` block to define a centralized color palette (`--white`, `--green`, `--black`, `--muted`)
 - Why it's used: Consistency across all three pages (`index.html`, `about.html`, `contact.html`). If a brand color needs updating, modifying it once in `:root` automatically spreads it across the entire site. It also helps the requirement for customizing themes cleanly.
 
@@ -31,4 +37,4 @@
 - What it does: Employs targeted media queries (`@media (max-width: 1200px)`, `900px`, `700px`, `600px`).
 - Why it's used:as viewports narrow (especially on mobile screens under 600px), multi-column grids (like the service features and partner logos) automatically collapse into single-column vertical stacks. This prevents text crowding and guarantees that touch targets remain thumb-friendly.
 
-English class and communications has always been my stronger skills, I notice alot of AI uses american spelling, I guess you can notice copy and paste from some, ill write code out on word and copy and paste when I can to save my hands from typing all day and night.
+English class and communications has always been my stronger skills, I notice alot of AI uses american spelling, I guess you can notice copy and paste from some, ill write code out on word and copy and paste when I can to save my hands from typing all day and night.i'd be lying if i say i dont have google at my fingertips to help build code, for any box, type of font or color. Its useful in my opinion. 
