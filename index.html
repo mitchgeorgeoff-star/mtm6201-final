@@ -95,7 +95,13 @@
       -->
       <section class="feature" id="discover" aria-labelledby="college-title">
         <div class="container feature-grid">
-          <img class="feature-image" src="images/school.jpg" alt="Graduates celebrating together at sunset">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="images/school-800.webp 800w, images/school-1200.webp 1200w"
+              sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 580px">
+            <img class="feature-image" src="images/school.jpg" alt="Graduates celebrating together at sunset" width="2000" height="1330">
+          </picture>
           <div class="feature-copy">
             <h2 id="college-title"><em>Discover.</em><br><span>Algonquin College</span></h2>
             <p>of Applied Arts and Technology is a publicly funded English-language college located in Ottawa, Ontario. The college serves the National Capital Region and the outlying areas of Eastern Ontario, Western Quebec, and Upstate New York.</p>
@@ -124,7 +130,13 @@
             <p>at Algonquin College is endless. We currently have the Algonquin Commons Theatre where we host a variety of events. Now with the coming of the ARC facility, not only will it be providing more space for the students to study, but it will also be bringing in more room for late-night entertainment.</p>
             <a class="button" href="about.html">Learn More</a>
           </div>
-          <img class="feature-image" src="images/entertainment.jpg" alt="Friends enjoying drinks together at a bar">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="images/entertainment-800.webp 800w, images/entertainment-1200.webp 1200w"
+              sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 580px">
+            <img class="feature-image" src="images/entertainment.jpg" alt="Friends enjoying drinks together at a bar" width="2000" height="1333">
+          </picture>
         </div>
       </section>
     </main>
