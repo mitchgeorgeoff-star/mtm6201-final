@@ -778,7 +778,8 @@ svg {
   gap: 28px;
 }
 
-.service-grid > img {
+.service-grid > img,
+.service-grid > picture > img {
   width: 100%;
   height: 235px;
   object-fit: cover;
@@ -1131,7 +1132,8 @@ svg {
     order: 1;
   }
 
-  .service-grid > img {
+  .service-grid > img,
+  .service-grid > picture > img {
     order: 2;
     height: 200px;
   }
