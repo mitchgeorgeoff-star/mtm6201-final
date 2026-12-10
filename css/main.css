@@ -1133,8 +1133,11 @@ svg {
   }
 
   .service-grid > img,
-  .service-grid > picture > img {
+  .service-grid > picture {
     order: 2;
+  }
+
+  .service-grid > picture > img {
     height: 200px;
   }
 
